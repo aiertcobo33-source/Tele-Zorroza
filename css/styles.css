@@ -44,7 +44,7 @@ p+p{margin-top:1rem}
 /* Portada */
 /* Imagen de fondo: guarda tu foto en img/fondo.jpg. La capa oscura (los dos rgba) mantiene legible el texto blanco;
    sube o baja el .65 y el .85 para oscurecer más o menos. Si no hay imagen, se ve el color de fondo. */
-.hero{background:linear-gradient(rgba(18,22,43,.65),rgba(18,22,43,.85)),url("../imagenes/images\ \(1\).png") center/cover no-repeat var(--ink);color:#fff;padding:5rem 0 0}
+.hero{background:linear-gradient(rgba(18,22,43,.65),rgba(18,22,43,.85)),url("../imagenes/portada.png") center/cover no-repeat var(--ink);color:#fff;padding:5rem 0 0}
 .hero h1{font-size:clamp(3.6rem,15vw,11rem);font-weight:800}
 .lead{max-width:34rem;font-size:1.25rem;margin:1.5rem 0 2rem}
 .bars{display:flex;height:clamp(40px,9vw,90px);margin-top:4rem}
