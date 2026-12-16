@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tele Zorroza Estudios</title>
+<link rel="icon" href="imagenes/logo.png" type="image/png">
+<meta name="description" content="Medio de comunicación, asociación y DJ del barrio de Zorroza, Bilbao. Barrio, euskera y deporte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="imagenes/logo.png" alt="" width="36" height="36">Tele Zorroza</a>
+    <nav class="menu" id="menu">
+      <a href="#inicio" data-i18n="nav-inicio">Inicio</a>
+      <a href="#dj">DJ</a>
+      <a href="#eventos" data-i18n="nav-eventos">Eventos</a>
+      <a href="#calendario" data-i18n="nav-calendario">Calendario</a>
+      <a href="#contacto" data-i18n="nav-contacto">Contacto</a>
+    </nav>
+    <button class="chip" id="lang" aria-label="Cambiar idioma / Hizkuntza aldatu">EU</button>
+    <button class="chip burger" id="burger" aria-label="Menú" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <h1>Tele Zorroza</h1>
+      <p class="lead" data-i18n="lead">¡Bienvenidos! Somos el medio de comunicación y la asociación del barrio bilbaíno de Zorroza.</p>
+      <a class="btn" href="#eventos" data-i18n="cta-ev">Ver eventos</a>
+      <a class="btn ghost" href="#contacto" data-i18n="cta-ct">Contacta con nosotros</a>
+    </div>
+    <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </section>
+
+  <section id="nosotros">
+    <div class="wrap two">
+      <div>
+        <h2 data-i18n="about-h">¿Quiénes somos?</h2>
+        <p data-i18n="about-p">Somos un medio de comunicación, asociación y grupo del barrio bilbaíno de Zorroza. Colaboramos con todas las entidades y asociaciones de nuestro barrio en la medida de lo posible, y promovemos tres cosas:</p>
+        <h3 class="where" data-i18n="where-h">¿Dónde estamos?</h3>
+        <p data-i18n="where-p">Nuesotros estamos en el barrio bilbaíno de Zorroza, en Bizkaia, Euskadi.</p>
+        <p><strong data-i18n="addr">Barrio de Zorroza, Bilbao. 48013</strong></p>
+      </div>
+      <ol class="pillars">
+        <li data-i18n="p1">Ayudamos al barrio y a sus asociaciones, y damos a conocer e informamos sobre todo Zorroza.</li>
+        <li data-i18n="p2">Promovemos y reforzamos el uso del euskera en el día a día.</li>
+        <li data-i18n="p3">Promovemos el deporte y todo lo que lo rodea.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="dj" id="dj">
+    <div class="wrap">
+      <h2>DJ By Tele Zorroza</h2>
+      <p class="zone" data-i18n="dj-zone">DJ y diskomovil por Gran Bilbao, Enkartaciones y Bizkaia.</p>
+      <div class="two">
+        <div>
+          <p data-i18n="dj-p1">Tras 2 años de experiencia nos adaptamos a lo que pide cada cliente. Somos un grupo joven capaz de animar desde los más pequeños hasta los más mayores, para que todos vivan una noche irrepetible.</p>
+          <p data-i18n="dj-p2">Tocamos en un gaztetxe, en un escenario, al aire libre o incluso de carropoteo: la mejor opción para cualquier evento.</p>
+          <p data-i18n="dj-p3">Un show con la mejor música actual y de siempre, micrófono, animación, regalos y fotógrafo para llevarte recuerdos de la noche, además de luces, humo, bengalas, confeti y globos.</p>
+          <a class="btn" href="#eventos" data-i18n="cta-ev">Ver eventos</a>
+        </div>
+        <div class="vids">
+          <iframe src="https://www.youtube-nocookie.com/embed/hvMZPDe5we4" title="DJ By Tele Zorroza" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="eventos">
+    <div class="wrap">
+      <h2 data-i18n="ev-h">Eventos</h2>
+      <p class="sub" data-i18n="ev-sub">Pulsa «Ver fotos» para ver las imágenes de cada evento.</p>
+      <p class="counter"><b id="count">0</b><span data-i18n="count-l">eventos realizados</span></p>
+      <div class="tools">
+        <div id="filters" class="filters"></div>
+        <input id="q" type="search" placeholder="Buscar evento…" aria-label="Buscar">
+      </div>
+      <ul id="events" class="events"></ul>
+      <p id="none" hidden data-i18n="none">Sin resultados.</p>
+      <button id="more" class="btn dark" data-i18n="more">Ver más</button>
+    </div>
+  </section>
+
+  <section class="alt" id="calendario">
+    <div class="wrap">
+      <h2 data-i18n="cal-h">Calendario</h2>
+      <p class="sub" data-i18n="cal-sub">Fechas reservadas y eventos realizados.</p>
+      <div class="calbox">
+        <div class="calhead">
+          <button class="chip" id="prev" aria-label="‹">‹</button>
+          <strong id="cal-title"></strong>
+          <button class="chip" id="next" aria-label="›">›</button>
+        </div>
+        <div class="cal" id="cal"></div>
+        <p class="legend">
+          <span class="lg"><i class="key res"></i><span data-i18n="leg-res">Fecha reservada</span></span>
+        </p>
+        <ul class="callist" id="cal-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2 data-i18n="ct-h">Contacta con nosotros</h2>
+      <div class="links">
+        <a href="mailto:telezorrozaestudios@gmail.com" style="--c:var(--c1)"><small>Email</small>telezorrozaestudios@gmail.com</a>
+        <a href="tel:+34688802512" style="--c:var(--c2)"><small data-i18n="tel">Teléfono</small>688 802 512</a>
+        <a href="tel:+34688787699" style="--c:var(--c3)"><small data-i18n="tel">Teléfono</small>688 787 699</a>
+        <a href="https://www.instagram.com/telezorroza" target="_blank" rel="noopener" style="--c:var(--c4)"><small>Instagram</small>@telezorroza</a>
+        <a href="https://www.tiktok.com/@telezorrozaestudios" target="_blank" rel="noopener" style="--c:var(--c5)"><small>TikTok</small>@telezorrozaestudios</a>
+        <a href="https://www.youtube.com/@telezorrozaestudios" target="_blank" rel="noopener" style="--c:var(--c5)"><small>YouTube</small>@telezorrozaestudios</a>
+        <a href="https://www.instagram.com/telezorrozakirolak" target="_blank" rel="noopener" style="--c:var(--c3)"><small data-i18n="sport">Noticias deportivas</small>@telezorrozakirolak</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© Tele Zorroza Estudios. Zorroza, Bilbao.</div>
+</footer>
+
+<script src="js/events.js"></script>
+<script src="js/reserved.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
