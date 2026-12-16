@@ -1,0 +1,46 @@
+/* ===== Eventos: añade, quita o edita líneas aquí =====
+   Formato: [fecha AAAA-MM-DD, título, descripción ES, descripción EU, enlace del botón "Ver fotos"]
+   El enlace es la URL completa que tú elijas (Drive, Google Fotos, Instagram, Flickr...).
+   Si no quieres botón "Ver fotos" en un evento, deja "" y no aparecerá. */
+const EVENTS = [
+
+["2026-10-31","Halloween 2026","DJ en Auzoka en Halloween","Gau Beltzan egindako DJ-a Auzokan","https://www.instagram.com/p/DfK78KNt0vy/","imagenes/laperrera.png"],
+["2026-09-26","Zorroza","Diskomovil en Zorroza","Diskomovil Zorrotzan","https://www.instagram.com/p/DdyWTGRAJKi/?img_index=1","imagenes/zorroza26.png"],
+["2026-09-12","Zorroza","Diskomovil en Zorroza Zorrotz Morrotz","Diskomovil Zorrotzan Zorrotz Morrotz","https://www.instagram.com/p/DdMKnHggL-x/?img_index=1","imagenes/zm.png"],
+["2026-08-23","Aste Nagusi","Diskomovil en Aste Nagusi","Diskomovil Aste Nagusi","https://www.instagram.com/p/Dca_Ll_jRoV/?img_index=1","imagenes/an.png"],
+["2026-07-31","Retuerto","Diskomovil en Retuerto","Diskomovil Retuerton","https://www.instagram.com/p/DbisL6njQmP/?img_index=1","imagenes/retuerto.png"],
+["2026-06-26","Llano","Diskomovil en Llano","Diskomovil Llanotik","https://www.instagram.com/p/DaHGi7cirBs/?img_index=1","imagenes/llano.png"],
+["2026-06-18","Desertu","Diskomovil en Desertu (Barakaldo)","Diskomovil Desertutik (Barakaldo)","https://www.instagram.com/p/DZyCCVgDaZc/?img_index=1","imagenes/desertu.png"],
+["2026-06-07","Munoa Eskola","Día del AMPA en la escuela Munoa","Ampa eguna Munoa Eskolan","https://www.instagram.com/p/DZTJPy0jRzk/?img_index=1","imagenes/munoa.png"],
+["2026-06-06","Ibarrekolanda","Diskomovil en Ibarrekolanda","Diskomovil Ibarrekolandatik","https://www.instagram.com/p/DZQqMcjDVaQ/?img_index=1","imagenes/ibarreko.png"],
+["2026-06-05","Zazpilanda Eskola","Diskofesta en la escuela Zazpilanda","Diskofesta Zazpilanda Eskolan","https://www.instagram.com/p/DZNsEacDTij/?img_index=1","imagenes/zazpilanda.png"],
+["2026-05-30","Gure Lurra","Diskomovil en Zorroza por el aniversario de Gure Lurra Elkartea","Diskomovil Zorrotzan Gure Lurra Elkartearen urteurrenagatik","https://www.instagram.com/p/DZBEkqjDQ9K/?img_index=1","imagenes/gure.png"],
+["2026-05-29","Alonsotegi","Diskomovil en Alonsotegi","Diskomovil Alonsotegitik","https://www.instagram.com/p/DY95mkhDZFd/?img_index=1","imagenes/alon.png"],
+["2026-05-15","Gurutzeta","Diskomovil en Cruces","Diskomovil Gurutzetan","https://www.instagram.com/p/DYZPAQbDVZj/?img_index=1","imagenes/gurutzeta.png"],
+["2026-04-30","Zorrotzako I. Gazte Eguna","El primer día joven de Zorroza","Zorrotzako lehen gazte eguna","https://www.instagram.com/p/DXyuopJjQsw/?img_index=1","imagenes/gazteeguna.png"],
+["2026-04-24","Lutxana","Diskomovil en Lutxana","Diskomovil Lutxanatik","https://www.instagram.com/p/DXjInQkjXi6/?img_index=1","imagenes/lutxana.png"],
+["2026-03-28","DJ Llano Korrika","Diskomovil en Llano para celebrar la Korrika","Llanon Korrika ospatzeko diskomobila","https://www.instagram.com/p/DWckUH_DRB4/?img_index=1","imagenes/korrika.png"],
+["2026-02-14","Trapagako inauteriak","Diskomovil en Trapaga celebrando los carnavales","Diskomobil Trapagatik inauteriak ospatzen","https://www.instagram.com/p/DUxp8XgjYLw/?img_index=1","imagenes/carnaval.png"],
+["2026-01-30","Tele Zorroza Jaia","Tele Zorroza cumple 5 años y lo celebramos por todo lo alto en Zorroza","Tele Zorrotza 5 urte bete zituen eta primeran ospatu genuen gure auzoan","https://www.instagram.com/p/DULP19DjWo5/?img_index=1","imagenes/telezorrozajaia.png"],
+["2025-12-27","Prenochevieja (Cruces)","Diskomovil en la prenochevieja de Cruces","Gurutzetako prenocheviejan egindako diskomobil","https://www.instagram.com/p/DS0UeflDVqc/?img_index=1","imagenes/cruces.png"],
+["2025-12-26","Urteko azken poteoa","Último poteo del año en Zorroza de la mano de DJ By Tele Zorroza","Urteko azken poteoa DJ By Tele Zorrotzaren eskutik","https://www.instagram.com/p/DSwf5LUDUOz/?img_index=1","imagenes/azkenpoteoa.png"],
+["2025-10-19","25 urteurrena Zorrotza BHI","DJ en la fiesta del 25 aniversario del instituto","DJ-a institutuaren 25 urteurrenean","https://www.instagram.com/p/DP_xuyjjGJu/?img_index=1","imagenes/insti.png"],
+["2025-10-04","Kuadrilla Eguna Gurutzetan","Diskomovil el día de las cuadrillas","Diskomobil Kuadrilla egunean","https://www.instagram.com/p/DPcNlB6DU0H/","imagenes/guru.png"],
+["2025-09-27","Zorrotzako jaiak 2025","Diskomovil en las fiestas de Zorroza","Zorrotzako jaietan egindako diskomobila","https://www.instagram.com/p/DPJlYQDDeQ9/?img_index=1","imagenes/zorroza.png"],
+["2025-09-26","Bajada de fiestas 2025","Animación en la bajada de fiestas de Zorroza","Zorrotzako jaitsieran egindako animazioa","https://www.instagram.com/p/DPJfupxjcrz/?img_index=1","imagenes/bajada.png"],
+["2025-08-17","Aste Nagusia 2025","Diskomovil el día de la konpartsa Txinbotarra","Txinbotarra konpartsaren egunean egindako diskomobila","https://www.instagram.com/p/DNftCB5NFx8/?img_index=1","imagenes/astenagusi.png"],
+["2025-06-14","Lonjero eguna (Trapaga)","Primera vez fuera de Zorroza","Lehen aldiz Zorrotzatik kanpo","https://www.instagram.com/p/DK96n9foh2l/?img_index=1","imagenes/lonjero.png"],
+["2025-05-17","Txinbo eguna","Diskomovil el día de Txinbotarrak","Diskomobil Txinbo egunean","https://www.instagram.com/p/DKKrXjNN04S/?img_index=1","imagenes/te.png"],
+["2025-03-08","Carnaval y 8M","Reparto de premios y discurso del 8M","Sarien banaketa eta M8ren diskurtsoa","https://www.instagram.com/p/DHERu47trtv/?img_index=1","imagenes/8m.png"],
+["2025-02-01","4 urte dando guerra","Noche de DJ en el gaztetxe de Zorroza, especial 4 años","Gaztetxean 4 urte betetzeagatik egindako DJ-a","https://www.instagram.com/p/DF2kzhHN8vs/?img_index=1","imagenes/gaztetxe.png"],
+["2024-12-17","Mateu Lahoz y Jon Núñez","Charla de Mateu Lahoz y Jon Núñez en Zorroza","Mateu Lahoz eta Jon Núñezen hitzaldia Zorrotzan","https://www.instagram.com/p/DDxbFguNqtf/","imagenes/mateu.png"],
+["2024-11-16","Harrapari","Diskomovil por el 15 aniversario de la peña Harrapari","Diskomobil Harrapari peñaren 15. urteurrenagatik","https://www.instagram.com/p/DCkIW-ZNYHh/?img_index=1","imagenes/harrapari.png"],
+["2024-09-28","Zorrotzako jaiak 2024","Diskomovil en las fiestas de Zorroza","Zorrotzako jaietako diskomobila","https://www.instagram.com/p/DBRRzpRtxjC/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA%3D%3D","imagenes/jaiak24.png"],
+["2024-08-18","Aste Nagusia 2024","Diskomovil en Aste Nagusia junto a la txupinera, la pregonera y Marijaia","Aste Nagusian egindako diskomobila txupinera, pregonera eta Marijaiarekin","https://www.instagram.com/p/C-5DeCJNhFz/?img_index=1","imagenes/an24.png"],
+["2024-06-15","Zorrotza Eguna 2024","Concierto en el gaztetxe para celebrar el Zorrotza Eguna","Gaztetxean egindako kontzertua Zorrotzako Eguna ospatzeko","https://www.instagram.com/p/C8Rt97atWOq/?img_index=1","imagenes/ze.png"],
+["2024-06-11","Zorrotza F.C. eta Errege Kopa","Entrevista al Zorrotza F.C. con motivo de la visita de la Copa del Rey a Zorroza","Elkarrizketa Zorrotza F.C.-ri Errege Kopa Zorrotzara ekarri zutelako","https://www.youtube.com/watch?v=vGLN-plyO2w","imagenes/entrevista.png"],
+["2024-02-17","Zorrotzako inauteriak 2024","Diskofesta en el frontón de Zorroza el día de carnavales","Diskofesta Zorrotzako frontoian, inauteri egunean","https://www.instagram.com/p/C3iQcRjNc43/?img_index=1","imagenes/inauteriak.png"],
+["2023-10-31","Halloween 2023","DJ en Auzoka en Halloween","Gau Beltzan egindako DJ-a Auzokan","https://www.instagram.com/p/CzGtvI3tN2y/?img_index=1","imagenes/hallowen23.png"],
+["2023-10-11","Zorrotzako F.S.","Entrevista a la directiva del Zorrotzako F.S.","Zorrotzako F.S.-ko direktibari egindako elkarrizketa","https://www.youtube.com/watch?v=UbZ9EPt51lM","imagenes/entrevista2.png"],
+["2023-09-22","Zorrotzako jaiak 2023","DJ en las fiestas de Zorroza","Zorrotzako jaietan egindako DJ-a","https://www.instagram.com/p/Cxk6ekFtA3R/?img_index=1","imagenes/primero.png"]
+];
